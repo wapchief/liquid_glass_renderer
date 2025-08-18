@@ -260,7 +260,7 @@ class Background extends HookWidget {
               ),
             ),
           ),
-          Padding(padding: EdgeInsetsGeometry.all(64), child: child),
+          Padding(padding: EdgeInsets.all(16), child: child),
         ],
       ),
     );

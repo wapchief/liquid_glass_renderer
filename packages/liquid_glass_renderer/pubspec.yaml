@@ -17,7 +17,7 @@ topics:
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
-  flutter: ">=3.32.4"
+  flutter: ">=3.29.0"
 
 # We only support Platforms that support Impeller.
 platforms:
@@ -33,10 +33,10 @@ dependencies:
   meta: ^1.16.0
 
 dev_dependencies:
-  alchemist: ^0.12.1
+  alchemist: ^0.11.0
   flutter_test:
     sdk: flutter
-  lintervention: ^0.3.1
+  lintervention: ^0.1.1
   mocktail: ^1.0.3
 
 flutter:

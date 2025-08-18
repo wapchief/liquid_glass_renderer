@@ -50,7 +50,7 @@ class LiquidRoundedSuperellipse extends LiquidShape {
   final Radius borderRadius;
 
   @override
-  OutlinedBorder get _equivalentOutlinedBorder => RoundedSuperellipseBorder(
+  OutlinedBorder get _equivalentOutlinedBorder => RoundedRectangleBorder(
         borderRadius: BorderRadius.all(borderRadius),
         side: side,
       );
